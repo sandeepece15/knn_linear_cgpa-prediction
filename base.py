@@ -124,7 +124,7 @@ else:
 # ==========================================================
 
 df.drop(
-    columns=["StudentID", "GradeClass"],
+    columns=["StudentID", "GradeClass","ParentOccupation","Gender","Ethnicity"],
     inplace=True,
     errors="ignore"
 )
